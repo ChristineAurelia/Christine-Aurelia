@@ -1,0 +1,55 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+  <meta charset="UTF-8" /> 
+
+  <title>Resep Pancake Enak</title> 
+
+</head> 
+
+<body> 
+
+  <h1>Classic Pancake Recipe</h1> 
+
+  <p>Nikmati pancake lembut, manis dan keemasan yang dibuat langsung dari awal, cocok untuk sarapan atau makan siang yang nyaman.</p> 
+
+ 
+
+  <h2>Bahan-bahan</h2> 
+
+  <ul> 
+
+    <li>1 cangkir tepung terigu serbaguna</li> 
+
+    <li>2 sendok makan gula</li> 
+
+    <li>1 sendok teh baking powder</li> 
+
+    <li>1 cangkir susu</li> 
+
+  </ul> 
+
+ 
+
+  <h2>Cara Membuat</h2> 
+
+  <ol> 
+
+    <li>Dalam mangkuk, kocok tepung, gula, dan baking powder.</li> 
+
+    <li>Aduk susu sedikit demi sedikit sampai adonan menjadi halus.</li> 
+
+    <li>Panaskan wajan yang sudah diolesi sedikit minyak di atas api sedang.</li> 
+
+    <li>Tuangkan adonan ke wajan; masak hingga gelembung terbentuk, lalu balik dan masak hingga keemasan.</li> 
+    <li>Pancake sudah matang, dan kalian bisa menuangkan sirup mapel dan mentega diatasnya, dan jadi deh, kalian bisa menikmati pancake tersebut.</li>
+
+  </ol> 
+  <img src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" alt="Delicious classic pancakes stacked on a plate" /> 
+
+</body> 
+
+</html>
